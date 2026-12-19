@@ -2,13 +2,13 @@
 
 <h1>Kitisak Phetchaiwong</h1>
 
-<p><strong>Software Engineering, Machine Vision and High-Performance Computing</strong></p>
+<p><strong>Problem Solving, System Design and Software Development</strong></p>
 
 </div>
 
-I am a Technical Engineer with a background in Electrical Engineering and an interest in software engineering, computer science, and applied mathematics.
+I enjoy exploring how systems work, from algorithms and mathematical concepts to the interaction between software and hardware. I approach engineering problems by examining requirements, identifying constraints, and evaluating existing capabilities, with an emphasis on correctness, maintainability, and clear execution paths.
 
-My current focus is on native desktop applications, industrial machine vision, and software that integrates with physical hardware. I explore system architecture, numerical computing, parallel processing, and GPU acceleration, with an emphasis on computational performance, correctness, and maintainability.
+My technical interests include computational performance, parallel computing, GPU acceleration, artificial intelligence, and computer vision. I also explore native compilation, binary deployment, source code protection, and techniques that increase resistance to reverse engineering.
 
 ## Technologies and Tools
 

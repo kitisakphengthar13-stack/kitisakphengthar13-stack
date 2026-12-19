@@ -26,7 +26,7 @@ My technical interests include computational performance, parallel computing, GP
 </p>
 <p>
 <strong>Development and Build Tools</strong><br><br>
-<a href="https://visualstudio.microsoft.com/" title="Visual Studio 2026"><img src="assets/visual-studio-2026.svg" alt="Visual Studio 2026" title="Visual Studio 2026" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="assets/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://cmake.org/" title="CMake"><img src="assets/cmake.svg" alt="CMake" title="CMake" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://git-scm.com/" title="Git"><img src="assets/git.svg" alt="Git" title="Git" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://github.com/" title="GitHub"><img src="assets/github.svg" alt="GitHub" title="GitHub" width="44" height="44" align="middle"></a>
+<a href="https://visualstudio.microsoft.com/" title="Visual Studio 2026"><img src="assets/visual-studio-2026.svg" alt="Visual Studio 2026" title="Visual Studio 2026" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://cmake.org/" title="CMake"><img src="assets/cmake.svg" alt="CMake" title="CMake" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://git-scm.com/" title="Git"><img src="assets/git.svg" alt="Git" title="Git" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://github.com/" title="GitHub"><img src="assets/github.svg" alt="GitHub" title="GitHub" width="44" height="44" align="middle"></a>
 </p>
 <p>
 <strong>Operating Systems</strong><br><br>

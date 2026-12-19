@@ -2,13 +2,13 @@
 
 <h1>Kitisak Phetchaiwong</h1>
 
-<p><strong>Problem Solving, System Design and Software Development</strong></p>
+<p><strong>Software Engineering, Machine Vision and High-Performance Computing</strong></p>
 
 </div>
 
-I enjoy exploring how systems work, from algorithms and mathematical concepts to the interaction between software and hardware. I approach engineering problems by examining requirements, identifying constraints, and evaluating existing capabilities, with an emphasis on correctness, maintainability, and clear execution paths.
+I am a Technical Engineer with a background in Electrical Engineering and an interest in software engineering, computer science, and applied mathematics.
 
-My technical interests include computational performance, parallel computing, GPU acceleration, artificial intelligence, and computer vision. I also explore native compilation, binary deployment, source code protection, and techniques that increase resistance to reverse engineering.
+My current focus is on native desktop applications, industrial machine vision, and software that integrates with physical hardware. I explore system architecture, numerical computing, parallel processing, and GPU acceleration, with an emphasis on computational performance, correctness, and maintainability.
 
 ## Technologies and Tools
 
@@ -63,6 +63,7 @@ My technical interests include computational performance, parallel computing, GP
 
 ## Selected Projects
 
-- **[Femto 1.0: Edge AI Waste Classification](https://github.com/kitisakphengthar13-stack/femto-1.0-edge-ai-waste-classification)**: An integrated edge computing system connecting visual perception, model inference, decision logic, and physical hardware control.
-- **[Anomaly Inspection Desktop App](https://github.com/kitisakphengthar13-stack/anomaly-inspection-desktop-app)**: A desktop inspection application that separates processing logic, graphical interaction, and command-line execution.
-- **[Edge Model Inspector](https://github.com/kitisakphengthar13-stack/edge-model-inspector)**: A tool for examining model artifacts, understanding their structure, and evaluating deployment compatibility.
+- **[Femto 1.0: Edge AI Waste Classification](https://github.com/kitisakphengthar13-stack/femto-1.0-edge-ai-waste-classification)**: An edge AI system integrating TensorRT inference, camera acquisition, and physical sorting on NVIDIA Jetson Orin Nano.
+- **[Anomaly Inspection Desktop App](https://github.com/kitisakphengthar13-stack/anomaly-inspection-desktop-app)**: A local desktop application for fixed-camera anomaly inspection, with part-presence verification and configurable model inference.
+- **[SAM3 AutoAnnotator](https://github.com/kitisakphengthar13-stack/SAM3-AutoAnnotator)**: A desktop workstation for AI-assisted image annotation, manual review, and dataset export.
+- **[Improve Skills](https://github.com/kitisakphengthar13-stack/improve-skills)**: A development workspace covering C++, Python, CUDA, and system integration, including a thermal simulation system built with C++23, pybind11, FastAPI, and PostgreSQL.

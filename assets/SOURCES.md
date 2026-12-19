@@ -20,6 +20,7 @@ The technology marks are used for identification. Trademarks remain the property
 | open3d.svg | [Source](https://github.com/simple-icons/simple-icons/blob/HEAD/icons/open3d.svg) |
 | pyside6.svg | [Source](https://github.com/devicons/devicon/blob/HEAD/icons/qt/qt-original.svg) |
 | postgresql.svg | [Source](https://github.com/devicons/devicon/blob/HEAD/icons/postgresql/postgresql-original.svg) |
+| sqlite.svg | [Source](https://github.com/devicons/devicon/blob/HEAD/icons/sqlite/sqlite-original.svg) |
 | windows.svg | [Source](https://github.com/devicons/devicon/blob/HEAD/icons/windows11/windows11-original.svg) |
 | linux.svg | [Source](https://github.com/devicons/devicon/blob/HEAD/icons/linux/linux-original.svg) |
 | docker.svg | [Source](https://github.com/terravidhal/logoforge/blob/HEAD/logos/docker/official-icon.svg) |

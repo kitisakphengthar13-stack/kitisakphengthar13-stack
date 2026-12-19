@@ -22,7 +22,7 @@ My technical interests include computational performance, parallel computing, GP
 </p>
 <p>
 <strong>Databases</strong><br><br>
-<a href="https://www.postgresql.org/" title="PostgreSQL"><img src="assets/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44" align="middle"></a>
+<a href="https://www.postgresql.org/" title="PostgreSQL"><img src="assets/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44" align="middle"></a> &nbsp;&nbsp; <a href="https://www.sqlite.org/" title="SQLite"><img src="assets/sqlite.svg" alt="SQLite" title="SQLite" width="44" height="44" align="middle"></a>
 </p>
 <p>
 <strong>Development and Build Tools</strong><br><br>
